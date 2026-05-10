@@ -1,0 +1,32 @@
+{
+  "name": "school-stationery-ecommerce",
+  "version": "1.0.0",
+  "description": "Premium school stationery and books marketplace for Lucknow",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^14.1.0",
+    "typescript": "^5.3.3",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/node": "^20.10.6",
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.376.0",
+    "@radix-ui/react-slot": "^2.0.2",
+    "@radix-ui/react-dialog": "^1.1.1",
+    "@radix-ui/react-popover": "^1.0.7",
+    "zustand": "^4.4.6",
+    "clsx": "^2.0.0",
+    "class-variance-authority": "^0.7.0"
+  }
+}
